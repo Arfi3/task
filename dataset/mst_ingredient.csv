@@ -1,0 +1,51 @@
+ingredient_id,ingredient_code,ingredient_name,unit,price_per_unit,status
+1,I001,Ayam,gram,64.18,ACTIVE
+2,I002,Daging Sapi,gram,174.499,ACTIVE
+3,I003,Telur,gram,107.93,ACTIVE
+4,I004,Usus Ayam,gram,155.079,ACTIVE
+5,I005,Bakso,gram,131.578,ACTIVE
+6,I006,Sosis,gram,153.313,ACTIVE
+7,I007,Suwiran Ayam,gram,64.447,ACTIVE
+8,I008,Daging Iris,gram,142.781,ACTIVE
+9,I009,Beras,gram,8.074,ACTIVE
+10,I010,Mie,gram,19.974,ACTIVE
+11,I011,Kentang,gram,20.075,ACTIVE
+12,I012,Tepung,gram,19.133,ACTIVE
+13,I013,Roti,gram,17.857,ACTIVE
+14,I014,Gula,gram,27.635,ACTIVE
+15,I015,Beras 7,gram,22.066,ACTIVE
+16,I016,Kol,gram,37.767,ACTIVE
+17,I017,Tauge,gram,33.693,ACTIVE
+18,I018,Tomat,gram,17.346,ACTIVE
+19,I019,Wortel,gram,13.828,ACTIVE
+20,I020,Daun Bawang,gram,43.007,ACTIVE
+21,I021,Timun,gram,41.601,ACTIVE
+22,I022,Selada,gram,13.714,ACTIVE
+23,I023,Bumbu Soto,gram,44.553,ACTIVE
+24,I024,Bawang Putih,gram,76.707,ACTIVE
+25,I025,Bawang Merah,gram,16.378,ACTIVE
+26,I026,Garam,gram,41.983,ACTIVE
+27,I027,Merica,gram,32.259,ACTIVE
+28,I028,Kaldu,gram,75.986,ACTIVE
+29,I029,Kecap,gram,78.744,ACTIVE
+30,I030,Sambal,ml,37.837,ACTIVE
+31,I031,Saus Tomat,ml,78.85,ACTIVE
+32,I032,Saus Cabe,ml,78.764,ACTIVE
+33,I033,Kecap Manis,ml,62.865,ACTIVE
+34,I034,Mayonnaise,ml,81.376,ACTIVE
+35,I035,Sambal 6,ml,35.901,ACTIVE
+36,I036,Teh,ml,37.55,ACTIVE
+37,I037,Kopi,ml,25.092,ACTIVE
+38,I038,Syrup Jeruk,ml,37.613,ACTIVE
+39,I039,Syrup Lemon,ml,30.957,ACTIVE
+40,I040,Susu,ml,25.318,ACTIVE
+41,I041,Es Batu,ml,49.568,ACTIVE
+42,I042,Teh 7,ml,30.357,ACTIVE
+43,I043,Kerupuk,gram,45.101,ACTIVE
+44,I044,Bawang Goreng,gram,108.319,ACTIVE
+45,I045,Keju,gram,28.156,ACTIVE
+46,I046,Meses,gram,49.831,ACTIVE
+47,I047,Kacang,gram,84.103,ACTIVE
+48,I048,Cokelat,gram,87.686,ACTIVE
+49,I049,Kerupuk 7,gram,101.388,ACTIVE
+50,I050,Bawang Goreng 8,gram,87.448,ACTIVE

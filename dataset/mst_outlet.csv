@@ -1,0 +1,11 @@
+outlet_id,outlet_code,outlet_name,city,region,opening_date,status
+1,O001,Solo 1,Surakarta,Central Java,2024-01-15,ACTIVE
+2,O002,Solo 2,Surakarta,Central Java,2024-06-01,ACTIVE
+3,O003,Klaten,Klaten,Central Java,2024-03-10,ACTIVE
+4,O004,Boyolali,Boyolali,Central Java,2024-05-20,ACTIVE
+5,O005,Sukoharjo,Sukoharjo,Central Java,2024-07-01,ACTIVE
+6,O006,Karanganyar,Karanganyar,Central Java,2024-08-15,ACTIVE
+7,O007,Jogja 1,Yogyakarta,DIY,2025-01-10,ACTIVE
+8,O008,Jogja 2,Yogyakarta,DIY,2025-03-15,ACTIVE
+9,O009,Semarang,Semarang,Central Java,2025-05-01,ACTIVE
+10,O010,Magelang,Magelang,Central Java,2025-07-01,ACTIVE

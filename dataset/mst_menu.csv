@@ -1,0 +1,31 @@
+menu_id,menu_code,menu_name,category,selling_price,status
+1,M001,Soto Ayam,Main Course,30096,ACTIVE
+2,M002,Soto Daging,Main Course,15682,ACTIVE
+3,M003,Soto Campur,Main Course,31578,ACTIVE
+4,M004,Nasi Ayam,Main Course,32581,ACTIVE
+5,M005,Nasi Daging,Main Course,25118,ACTIVE
+6,M006,Nasi Goreng Ayam,Main Course,24538,ACTIVE
+7,M007,Nasi Goreng Daging,Main Course,34502,ACTIVE
+8,M008,Mie Goreng,Main Course,25439,ACTIVE
+9,M009,Mie Ayam,Main Course,20665,ACTIVE
+10,M010,Soto Spesial,Main Course,28042,ACTIVE
+11,M011,Es Teh,Beverage,6733,ACTIVE
+12,M012,Teh Hangat,Beverage,6256,ACTIVE
+13,M013,Es Jeruk,Beverage,4793,ACTIVE
+14,M014,Jeruk Hangat,Beverage,7052,ACTIVE
+15,M015,Kopi Susu,Beverage,6792,ACTIVE
+16,M016,Kopi Hitam,Beverage,10941,ACTIVE
+17,M017,Es Lemon Tea,Beverage,6063,ACTIVE
+18,M018,Perkedel,Side Dish,15522,ACTIVE
+19,M019,Sate Usus,Side Dish,13154,ACTIVE
+20,M020,Sate Telur,Side Dish,11959,ACTIVE
+21,M021,Tahu Goreng,Side Dish,12245,ACTIVE
+22,M022,Tempe Goreng,Side Dish,16131,ACTIVE
+23,M023,Pisang Goreng,Snack,10210,ACTIVE
+24,M024,Tahu Crispy,Snack,8615,ACTIVE
+25,M025,Kentang Goreng,Snack,17015,ACTIVE
+26,M026,Roti Bakar,Snack,18375,ACTIVE
+27,M027,Cireng,Snack,14760,ACTIVE
+28,M028,Puding,Dessert,9020,ACTIVE
+29,M029,Es Campur,Dessert,21331,ACTIVE
+30,M030,Kolak,Dessert,20589,ACTIVE
