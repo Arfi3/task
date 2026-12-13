@@ -1,0 +1,2 @@
+total_orders,total_sales_lines,total_qty,total_revenue,revenue_with_cogs,revenue_without_cogs,total_cogs,gross_profit,gross_margin_pct,average_order_value
+7063,8500,16304.0,281829906.0,277559818.0,4270088.0,131973180.43057056,145586637.56942946,52.45234653145271,39902.29449242532
