@@ -1,4 +1,4 @@
-# SSB Technical Assessment – Data Engineer / Data Generalist
+# SSB Technical Assessment
 
 Analisis data penjualan F&B (6 tabel, periode 1 Januari – 31 Maret 2026): pemahaman data, transformasi SQL, data quality, pipeline, dataset analitik, analisis dan rekomendasi bisnis, serta dashboard.
 
